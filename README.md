@@ -11,22 +11,27 @@
 ## 🔧 **Technical Skills**
 
 ### **Languages & Fundamentals**
-```
-🐍 Python  •  ⚙️ C  •  ⚙️ C++  •  🗄️ SQL
-```
+<p align="left">
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,mysql" />
+</a>
+</p>
 
 ### **Data & Visualization Tools**
-```
-📊 NumPy  •  🐼 Pandas  •  📈 Matplotlib
-📊 Power BI  •  🗄️ MySQL  •  🎨 Canva
-```
+<p align="left">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=matplotlib&logoColor=black" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+</p>
 
 ### **Currently Learning**
-```
-🧠 Deep Learning  •  🔗 Neural Networks  •  📝 NLP
-🤖 LLMs  •  💬 Prompt Engineering  •  🏗️ AI Systems Design
-```
-
+<p align="left">
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,figma" />
+</a>
+</p>
 ---
 
 ## 📚 **Certifications & Coursework**
